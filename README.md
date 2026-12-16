@@ -107,7 +107,7 @@ Every issue is reported once. Reports carry the `radar-report` label, and an iss
 Each entry in `repos` is either:
 
 - `"owner/name"`: every new issue, looking back `lookback_days` (7). Best for small and medium projects.
-- `{"repo": "owner/name", "labels": [...]}`: only issues with one of those labels, looking back `labelled_lookback_days` (30). Use this for very large projects, so that only issues meant for outside contributors (`good first issue`, `help wanted`, …) appear. Label names must match the repository's labels exactly, or nothing is found.
+- `{"repo": "owner/name", "labels": [...], "exclude_labels": [...]}`: only issues with one of `labels`, looking back `labelled_lookback_days` (30). Use `labels` for very large projects, so that only issues meant for outside contributors (`good first issue`, `help wanted`, …) appear — label names must match the repository's labels exactly, or nothing is found. Per-entry `exclude_labels` is optional and adds to the top-level `exclude_labels` list for that project only (matched case-insensitively).
 
 Other settings: `max_comments` (2) and `exclude_labels`. Each project costs about 2 points of the GitHub API's 5,000-points-an-hour limit, so a few hundred projects is fine.
 
