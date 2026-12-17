@@ -29,7 +29,6 @@
     "huggingface/optimum",
     "deepspeedai/DeepSpeed",
     "microsoft/graphrag",
-    "pydantic/pydantic",
     {"repo": "huggingface/transformers", "labels": ["Good First Issue", "Good First Documentation Issue", "Help wanted"]},
     {"repo": "huggingface/diffusers", "labels": ["good first issue", "help wanted"]},
     {"repo": "huggingface/peft", "labels": ["good first issue", "help wanted"]},
